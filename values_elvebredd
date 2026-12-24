@@ -1,9 +1,9 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-24T07:49:35.744Z",
+  "updatedAt": "2026-12-24T19:38:48.267Z",
   "source": "elvebredd-owner-published-snapshot",
   "sourceUrl": "https://elvebredd.com/calculator",
-  "itemCount": 3490,
+  "itemCount": 3491,
   "valueScale": "elvebredd-display-values",
   "variantKeys": {
     "NP": "No Potion / Normal / Default no-potion value when exposed",
@@ -39,7 +39,7 @@
     "gifts": 68,
     "other": 28,
     "pet wear": 956,
-    "pets": 822,
+    "pets": 823,
     "stickers": 366,
     "strollers": 103,
     "toys": 746,
@@ -162706,14 +162706,84 @@
       "rarity": "uncommon",
       "status": "Ready",
       "image": "/images/pets/Snowy Bear.png"
+    },
+    "aurelicorn": {
+      "displayName": "Aurelicorn",
+      "category": "pets",
+      "source": "elvebredd",
+      "NP": 12,
+      "F": 12.6,
+      "R": 12.5,
+      "FR": 13.5,
+      "N": 50,
+      "NF": 51,
+      "NR": 51,
+      "NFR": 52,
+      "M": 217,
+      "MF": 218.9,
+      "MR": 218,
+      "MFR": 220,
+      "demand": {},
+      "aliases": [],
+      "valueMeta": {
+        "source": {
+          "NP": "elvebredd-public:rvalueNopotion",
+          "F": "elvebredd-public:rvalueFly",
+          "R": "elvebredd-public:rvalueRide",
+          "FR": "elvebredd-public:rvalueFlyRide",
+          "N": "elvebredd-public:nvalueNopotion",
+          "NF": "elvebredd-public:nvalueFly",
+          "NR": "elvebredd-public:nvalueRide",
+          "NFR": "elvebredd-public:nvalueFlyRide",
+          "M": "elvebredd-public:mvalueNopotion",
+          "MF": "elvebredd-public:mvalueFly",
+          "MR": "elvebredd-public:mvalueRide",
+          "MFR": "elvebredd-public:mvalueFlyRide"
+        },
+        "confidence": {
+          "NP": "direct-snapshot",
+          "F": "direct-snapshot",
+          "R": "direct-snapshot",
+          "FR": "direct-snapshot",
+          "N": "direct-snapshot",
+          "NF": "direct-snapshot",
+          "NR": "direct-snapshot",
+          "NFR": "direct-snapshot",
+          "M": "direct-snapshot",
+          "MF": "direct-snapshot",
+          "MR": "direct-snapshot",
+          "MFR": "direct-snapshot"
+        },
+        "originalRaw": {
+          "NP": 12,
+          "F": 12.6,
+          "R": 12.5,
+          "FR": 13.5,
+          "N": 50,
+          "NF": 51,
+          "NR": 51,
+          "NFR": 52,
+          "M": 217,
+          "MF": 218.9,
+          "MR": 218,
+          "MFR": 220
+        },
+        "notes": [
+          "Imported as a new pet from the owner-published Elvebredd snapshot."
+        ],
+        "elvebreddId": 3559
+      },
+      "rarity": "legendary",
+      "status": "Ready",
+      "image": "/images/pets/Aurelicorn.png"
     }
   },
   "lastElveSource": {
     "repo": "xjacksssss/elve-values-public",
-    "snapshotAt": "2026-12-24T05:17:33.662Z",
-    "importedAt": "2026-12-24T07:49:35.744Z",
+    "snapshotAt": "2026-12-24T18:25:41.274Z",
+    "importedAt": "2026-12-24T19:38:48.267Z",
     "matchedItems": 3488,
-    "insertedPets": 0,
-    "changedFields": 555
+    "insertedPets": 1,
+    "changedFields": 0
   }
 }
