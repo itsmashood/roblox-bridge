@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-31T08:32:46.154Z",
+  "updatedAt": "2026-12-31T20:40:38.996Z",
   "source": "elvebredd-owner-published-snapshot",
   "sourceUrl": "https://elvebredd.com/calculator",
   "itemCount": 3495,
@@ -102761,10 +102761,10 @@
       "displayName": "Panda Cap",
       "category": "pet wear",
       "source": "elvebredd",
-      "NP": 2300,
+      "NP": 2200,
       "F": 0,
       "R": 0,
-      "FR": 2300,
+      "FR": 2200,
       "N": 0,
       "NF": 0,
       "NR": 0,
@@ -102785,8 +102785,8 @@
           "NP": "direct-snapshot"
         },
         "originalRaw": {
-          "FR": 2300,
-          "NP": 2300
+          "FR": 2200,
+          "NP": 2200
         },
         "notes": [
           "NP copied from Elvebredd's regular rvalue for confirmed non-pet (explicit Elvebredd category/type 'pet wear'). FR was preserved for backwards compatibility."
@@ -163060,10 +163060,10 @@
   },
   "lastElveSource": {
     "repo": "xjacksssss/elve-values-public",
-    "snapshotAt": "2026-12-31T05:26:23.469Z",
-    "importedAt": "2026-12-31T08:32:46.154Z",
-    "matchedItems": 3492,
-    "insertedPets": 1,
-    "changedFields": 361
+    "snapshotAt": "2026-12-31T19:37:07.543Z",
+    "importedAt": "2026-12-31T20:40:38.996Z",
+    "matchedItems": 3493,
+    "insertedPets": 0,
+    "changedFields": 2
   }
 }
